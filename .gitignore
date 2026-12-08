@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# 离线大型二进制包统一托管于 GitHub Releases (Google_科研院_资格扫描.zip)
+core/frida-server
+core/platform-tools/
+core/vending_apks/
+core/google_one_apks/
+core/googleapks_12.0.zip
