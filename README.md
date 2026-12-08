@@ -4,7 +4,7 @@
 
 **Google One / Google AI Pro (2TB·5TB) / Google AI Ultra (20TB·30TB) 优惠与免费试用资格一键扫描 & 原生 Play 收银台直拉工具**
 
-[![下载免配置完整包](https://img.shields.io/badge/📦_一键下载免配置完整包-Google__科研院__资格扫描.zip_(v1.0.0)-16a34a?style=for-the-badge&logo=github)](https://github.com/sanzi8/Google_One_Scanner/releases/latest/download/Google_科研院_资格扫描.zip)
+[![下载免配置完整包](https://img.shields.io/badge/📦_一键下载免配置完整包-Google__科研院__资格扫描_(v1.0.0)-16a34a?style=for-the-badge&logo=github)](https://github.com/sanzi8/Google_One_Scanner/releases/latest/download/Google_One_Scanner_v1.0.0.zip)
 [![Telegram 科研交流群](https://img.shields.io/badge/✈️_Telegram_官方交流群-Google_科研院（研究生）-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/+ssGVZGeGTQRiNDY1)
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10_%2F_11-2563eb?style=flat-square&logo=windows)
@@ -43,7 +43,7 @@
 ### 方式一：下载开箱即用完整包（🔥 强烈推荐新手）
 
 1. **下载解压**
-   前往 [**Releases 页面**](https://github.com/sanzi8/Google_One_Scanner/releases/latest)（或直接点击 👉 [**下载 `Google_科研院_资格扫描.zip`**](https://github.com/sanzi8/Google_One_Scanner/releases/latest/download/Google_科研院_资格扫描.zip)），解压到电脑任意文件夹。
+   前往 [**Releases 页面**](https://github.com/sanzi8/Google_One_Scanner/releases/latest)（或直接点击 👉 [**下载免配置完整包 `Google_科研院_资格扫描 (v1.0.0)`**](https://github.com/sanzi8/Google_One_Scanner/releases/latest/download/Google_One_Scanner_v1.0.0.zip)），解压到电脑任意文件夹（解压后目录即为 `Google_科研院_资格扫描`）。
    > 💡 完整包已内置 `ADB`、`frida-server (16.7.19 x86_64)`、`Play 商店 54.4 黄金兼容版 APK` 与 `Google One 离线 APK`，无需自己到处找环境包。
 
 2. **准备安卓模拟器（推荐 MuMu 模拟器 12）**
